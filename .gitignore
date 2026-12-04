@@ -1,3 +1,6 @@
+project-photon.code-workspace
+.agents/*
+
 # Logs
 logs
 *.log
