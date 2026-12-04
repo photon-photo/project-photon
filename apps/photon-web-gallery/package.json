@@ -1,0 +1,20 @@
+{
+  "name": "photon-web-gallery",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Photon Web Gallery is a platform for showcasing media files created with Photon Camera, ensuring authenticity and integrity through cryptographic hashing.",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc && vp build",
+    "preview": "vp preview"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "dependencies": {
+    "cloudflare-images": "catalog:"
+  }
+}

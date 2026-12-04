@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#3b6091","on-surface-variant":"#43474f","on-surface":"#181c23","background":"#f9f9ff","on-tertiary-container":"#fff6f4","tertiary-container":"#ae5a41","outline-variant":"#c3c6d0","on-background":"#181c23","primary-container":"#4f73a6","secondary-fixed":"#dfe2ea","surface-container-highest":"#dfe2ec","on-secondary-fixed":"#181c21","surface-bright":"#f9f9ff","on-error-container":"#93000a","primary-fixed-dim":"#a5c8ff","surface":"#f9f9ff","inverse-surface":"#2d3138","on-secondary":"#ffffff","on-secondary-fixed-variant":"#43474d","tertiary":"#90422c","inverse-primary":"#a5c8ff","tertiary-fixed-dim":"#ffb5a0","on-tertiary-fixed-variant":"#78311b","surface-container-low":"#f1f3fd","on-primary-fixed":"#001c3a","on-tertiary":"#ffffff","error-container":"#ffdad6","outline":"#737780","surface-dim":"#d7dae3","inverse-on-surface":"#eef0fa","primary-fixed":"#d4e3ff","on-secondary-container":"#61656b","on-tertiary-fixed":"#3b0900","surface-container-high":"#e5e8f2","on-primary-fixed-variant":"#204878","primary":"#355a8c","secondary-fixed-dim":"#c3c6ce","on-primary-container":"#f6f7ff","on-error":"#ffffff","on-primary":"#ffffff","surface-variant":"#dfe2ec","surface-container-lowest":"#ffffff","secondary":"#5b5f65","tertiary-fixed":"#ffdbd1","secondary-container":"#dfe2ea","surface-container":"#ebeef7","error":"#ba1a1a"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-lg":"1rem",gutter:"1rem","space-sm":"0.5rem","space-xl":"1.5rem",margin:"1.5rem","space-md":"0.75rem","space-xs":"0.25rem","space-2xl":"2rem","margin-mobile":"1rem","gutter-dense":"0.5rem"},fontFamily:{"body-md":["Inter"],"display-lg-mobile":["Inter"],"headline-sm":["Inter"],"label-caps":["JetBrains Mono"],"mono-md":["JetBrains Mono"],"headline-md":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"mono-sm":["JetBrains Mono"],"mono-lg":["JetBrains Mono"]},fontSize:{"body-md":["13px",{lineHeight:"18px",letterSpacing:"0em",fontWeight:"400"}],"display-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"headline-sm":["16px",{lineHeight:"22px",letterSpacing:"-0.005em",fontWeight:"600"}],"label-caps":["10px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}],"mono-md":["12px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["15px",{lineHeight:"22px",letterSpacing:"-0.005em",fontWeight:"400"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"400"}],"display-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"600"}],"mono-sm":["11px",{lineHeight:"14px",letterSpacing:"0.01em",fontWeight:"400"}],"mono-lg":["13px",{lineHeight:"18px",letterSpacing:"-0.01em",fontWeight:"500"}]}}}}</script></head><body class="dark bg-[#0a0d14] text-[#dfe2ef] font-body-md antialiased selection:bg-primary/20"><header class="fixed top-0 left-0 right-0 z-50 bg-[#0f131c]/95 backdrop-blur-md border-b border-[#222938]"><div class="h-14 w-full px-space-xl flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group" href="#"><img alt="Photon Logo" class="h-7 w-auto object-contain brightness-125 contrast-125" src="https://lh3.googleusercontent.com/aida/ALJJyrCUEMk_7_EebOKc58EtTynp6mmr_QPzl4nuHLlPDvLUD_mfCBJhy8W37FmmcyLG9ZW5Yx6tTpW9FxTusEtcnBaJfdoObC6fTXjSOth1jwOdhlLv-bAXhLc8Vw8uMp5JRrVxplKtJO80LrO1512dh2llb_5CGBWHsnlwdGCZEt-ACJVUQTF1063OKVuluWYta9BRCs4s9TD71JgVgDKlu-OuQmYRBkhj7JjwaCNwZA"/><span class="font-headline-sm text-headline-sm text-[#f1f4f9] tracking-tight">Photon</span><span class="px-1.5 py-0.5 rounded bg-[#1e2536] text-[10px] font-mono-sm text-primary uppercase tracking-widest border border-primary/20">Studio</span></a><nav class="hidden lg:flex items-center gap-space-lg h-14" data-active-classes="text-primary border-b-2 border-primary font-headline-sm"><a aria-current="page" class="inline-flex items-center h-full px-space-xs transition-colors text-primary border-b-2 border-primary font-headline-sm" data-path="explore" href="#">Explore</a><a class="inline-flex items-center h-full px-space-xs text-[#8d919b] hover:text-[#f1f4f9] font-headline-sm text-headline-sm transition-colors" data-path="community" href="#">Community</a><a class="inline-flex items-center h-full px-space-xs text-[#8d919b] hover:text-[#f1f4f9] font-headline-sm text-headline-sm transition-colors" data-path="raw" href="#">RAW Calibrated</a><a class="inline-flex items-center h-full px-space-xs text-[#8d919b] hover:text-[#f1f4f9] font-headline-sm text-headline-sm transition-colors" data-path="pricing" href="#">Grading Suites</a></nav></div><div class="flex-1 max-w-md hidden md:block"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-space-sm text-[#8d919b] text-[18px] pointer-events-none select-none">search</span><input class="w-full h-8 pl-8 pr-12 bg-[#141925] border border-[#262f42] rounded text-[#dfe2ef] placeholder:text-[#6a7282] font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="Search captures, color-spaces, sensor EXIF..." type="text"/><kbd class="absolute right-space-sm px-1.5 py-0.5 bg-[#1b2232] border border-[#2b354b] rounded text-[#8d919b] font-mono-sm text-[10px] select-none pointer-events-none">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-1.5 px-2 py-1 rounded bg-[#131924] border border-[#242e42] text-[11px] font-mono-sm text-[#a8c8ff]"><span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span><span>D65 REF: 18% GREY</span></div><a class="h-8 px-space-md inline-flex items-center justify-center font-headline-sm text-body-md text-[#8d919b] hover:text-[#f1f4f9] hover:bg-[#1a202e] rounded transition-colors" data-path="sign-in" href="#">Sign in</a><button class="h-8 px-space-md inline-flex items-center justify-center gap-space-xs bg-primary text-[#002955] font-headline-sm text-body-md font-semibold rounded hover:bg-[#c0d8ff] transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[16px]">upload</span><span>Import RAW</span></button><div class="pl-space-xs border-l border-[#222938]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUXUmZ8IqdQx6bnhRE8anNC-bAR4yRZy9PwNxu-3K9EIIQoK9JpOFQCb2WStUOMfcwN4lWHAJzsaTQLUbkkM7YSONjpXyemFmkpATHLjUU-O0Synvbh9CrxtI9sqJNNPp094jpTn6JkWJ0o_kO-2DyH67n9kE-SOPf9IuBXBxWT9AhCkqrembFQEKltNSfcPoJzBWAg2T8RPTpYGvFQzfPkiaZfaKTdXbxTX4LSQ"/></div></div></div></header><main class="w-full pt-14 bg-[#0a0d14] min-h-[calc(100vh-3.5rem)]"><div class="flex flex-col w-full">
+<!-- Top Utility & Metric Band -->
+<div class="w-full bg-[#0d111a] border-b border-[#1b2230] px-space-xl py-space-xs flex flex-wrap items-center justify-between text-[#8d919b] font-mono-sm text-mono-sm"><div class="flex items-center gap-space-md"><span class="inline-flex items-center gap-1.5 text-primary font-medium"><span class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_#a8c8ff] animate-pulse"></span>STREAM: STUDIO CALIBRATED</span><span class="text-[#2a3449]">|</span><span>INDEXED ASSETS: <strong class="text-[#f1f4f9] font-mono-md text-mono-md font-semibold">54,210 RAW</strong></span><span class="hidden md:inline text-[#2a3449]">|</span><span class="hidden md:inline text-[#a8c8ff]/90">CALIBRATION: sRGB D65 / ACEScc WIDE-GAMUT</span></div><div class="flex items-center gap-space-lg"><span class="hidden lg:inline text-[#8d919b]">BANDWIDTH: 1.42 GB/s UNCOMPRESSED</span><span class="text-[#2a3449] hidden lg:inline">|</span><span class="text-[#dfe2ef]">BENCH CLOCK 14:02:18 UTC</span></div></div>
+<!-- Hero & Filter Bar -->
+<section class="w-full px-space-xl py-space-lg bg-[#0e121b] border-b border-[#1a2130] flex flex-col gap-space-md"><div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md"><div class="flex flex-col gap-1 max-w-3xl"><div class="flex items-center gap-space-xs text-primary font-mono-sm text-mono-sm uppercase tracking-wider"><span class="material-symbols-outlined text-[15px]">filter_center_focus</span><span>Optical Curation Matrix v2.4 // Darkroom Node</span></div><h1 class="font-display-lg text-display-lg text-[#f1f4f9] tracking-tight">Explore Community Captures</h1><p class="font-body-lg text-body-lg text-[#8d919b]">Over 50,000+ uncompressed high-resolution RAW &amp; 35mm captures calibrated by computational curators worldwide.</p></div><div class="flex flex-wrap items-center gap-space-sm font-mono-sm text-mono-sm"><div class="flex items-center bg-[#151a26] border border-[#262f42] p-0.5 rounded"><button class="px-space-sm py-1 bg-[#222a3d] text-[#f1f4f9] shadow-sm rounded-sm font-headline-sm text-body-sm flex items-center gap-1 border border-primary/30" id="view-standard" type="button"><span class="material-symbols-outlined text-[16px] text-primary">grid_view</span><span>Standard</span></button><button class="px-space-sm py-1 text-[#8d919b] hover:text-[#f1f4f9] rounded-sm font-headline-sm text-body-sm flex items-center gap-1 transition-colors" id="view-dense" type="button"><span class="material-symbols-outlined text-[16px]">density_small</span><span>Dense (6-Col)</span></button></div><div class="relative"><select class="appearance-none bg-[#151a26] border border-[#262f42] text-[#dfe2ef] font-body-md text-body-sm pl-space-md pr-8 py-1.5 rounded shadow-sm focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"><option>Latest Uploads</option><option>Highest Rated (Signal/Noise)</option><option>Focal Length: 35mm Equiv.</option><option>Dynamic Range (EV Stops)</option></select><span class="material-symbols-outlined absolute right-2 top-1.5 pointer-events-none text-[#8d919b] text-[16px]">expand_more</span></div><div class="relative"><select class="appearance-none bg-[#151a26] border border-[#262f42] text-[#dfe2ef] font-body-md text-body-sm pl-space-md pr-8 py-1.5 rounded shadow-sm focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"><option>All Sensor Systems</option><option>Leica M / SL2 Full-Frame</option><option>Hasselblad X2D 100C</option><option>Sony Alpha A7R V</option><option>Fujifilm GFX Medium Format</option><option>Canon EOS R5 C</option></select><span class="material-symbols-outlined absolute right-2 top-1.5 pointer-events-none text-[#8d919b] text-[16px]">photo_camera</span></div></div></div><div class="flex items-center justify-between gap-space-md overflow-x-auto pb-1 pt-space-xs scrollbar-none"><div class="flex items-center gap-space-xs flex-nowrap shrink-0"><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-primary text-[#002955] font-semibold font-mono-sm text-mono-sm shadow-sm transition-all" type="button"><span class="w-1.5 h-1.5 rounded-full bg-[#002955]"></span>Trending</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Editorial Picks</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Monochrome High-EV</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Street &amp; Nocturne</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Brutalist Architecture</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Portraits (Unretouched)</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Alpine &amp; Terrestrial</button><button class="h-7 px-space-md inline-flex items-center gap-1.5 rounded-sm bg-[#151a26] border border-[#242e42] text-[#dfe2ef] hover:bg-[#1f2638] font-mono-sm text-mono-sm transition-colors" type="button">Analog &amp; 35mm Emulsion</button></div><div class="hidden xl:flex items-center gap-space-sm text-[#8d919b] font-mono-sm text-mono-sm shrink-0"><span class="flex items-center gap-1 text-[#a8c8ff]"><span class="material-symbols-outlined text-[15px] text-primary">hdr_auto</span>16-Bit RAW Calibrated</span></div></div></section>
+<!-- 6-Column High-Density Masonry Grid Canvas -->
+<div class="w-full px-space-xl py-space-md bg-[#0a0d14]">
+<div class="columns-1 sm:columns-2 md:columns-3 lg:columns-4 xl:columns-6 gap-3 [column-fill:_balance]" id="gallery-masonry">
+<!-- Tile 1: Tokyo Cyber Nocturne (Tall 3:4) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Cyberpunk rain-slicked Shinjuku alley illuminated by cold cyan and amber neon signs, dramatic reflections on wet asphalt, shot on Leica M11 Noctilux 50mm f/0.95 at night with cinematic shallow depth of field and authentic micro-contrast." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClxmk-L0ns5XXSYYUuN0iTezRg-MNOYhUCUZAoy5GYvbdxLF7ZtJbhaAvV1F9daVMfTdfTfmvlKfxKJCacExqGpFJ_bRTeenzwRSdB3RgKlCjzVKztgPWu_FLixcEY5acn7KUzE5ob9hbhVuzrsdHVxm6dVo8IPXkvYlJmmSh27BFaeI3HhXwNcH9mJLu0gB8Wymh5RuTRuJt_EvyLkgSx6UZ6odJ0_cdTJWMNFg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p- space-sm text-white">
+<div class="flex items-center justify-between">
+<span class="bg-inverse-surface/80 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] font-mono-sm text-primary-fixed-dim uppercase tracking-wider">RAW · 60MP</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" title="Bookmark" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica M11 · 50mm f/0.95</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" title="Download DNG" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">KT</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Kaito Tanaka</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>1,842</span>
+</div>
+</div>
+</div>
+<!-- Tile 2: Brutalist Architectural Concrete (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Monolithic brutalist raw concrete library in London with rhythmic geometric shadows, precise hard light angular falloff, captured on Hasselblad X2D 100C with 38mm f/2.5 lens, high tonal range, perfectly straight architectural perspective." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWwEpweR8om8D6a9eH86tftO8PUmyUp0jj1TpoupEpyKsz63KpvIMBv5VdkfC8bBo52Vsc-R2WwBlH3pEi7HdK9iQu7PA6zNAg0ixi6GXw_JC3pXUnbviMMtc-rKS8x5Rd0wBVHUJIOsm7RmGV8r5Ig524EOtzDVUIRRNxWlvMRutTveuK5SHxiCk9Amgkt6T8O4-Gq3ybekMPl6nUQ2Bs6OWuNvJ_nkCuEf0hkQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Hasselblad X2D · 38mm</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">100MP F/8.0</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-secondary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">SL</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Soren Lindqvist</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>954</span>
+</div>
+</div>
+</div>
+<!-- Tile 3: High-Contrast Studio Portrait (Tall 9:16) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[9/16] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="High-contrast chiaroscuro studio editorial portrait of a woman with braided hair, deep obsidian shadows and sharp rim light sculpting facial cheekbones, uncompressed skin pores, shot on Sony A7R V with 85mm f/1.2 GM lens at ISO 100." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOMoU4yRNNizWEP0hXthF3cjbBwIizANXWzuGg5S-a46tIQfYKQ836lXe9Vx9FMmh_arx2jkwlmLNZYmrmvtYCZsQE72ktEF-QGo13MJ1zIhvo9AjMkpwQ0yt38LE_RUD5b-FkfujNdsh3sKe2mj_gn4d2mPK89DRpH1-g_y3ubSec-BAYJAq9TuKN6tbHNkIdCwW_FN4e2WgxqL7VnVA2fyULReo218GgSTejCg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex items-center justify-between">
+<span class="bg-primary/90 px-1.5 py-0.5 rounded text-[10px] font-mono-sm uppercase">Curator Pick</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Sony A7R V · 85mm f/1.2</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">AD</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Amara Diallo</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>2,310</span>
+</div>
+</div>
+</div>
+<!-- Tile 4: Misty Alpine Fissure (Wide 16:9) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Moody cinematic panoramic mountain ridge in the Dolomites veiled in drifting volumetric fog and glacial blue morning light, subtle climber silhouette on distant crest, shot with Fujifilm GFX 100 II medium format camera." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5U7Nei662eqzR22qEpo8PrkZBUDyaS-9OgWEP-XsYopsSpJZ1xhdkZdT71vinxd_EFyExCcPyW3gtC16Xs2WaK_J1CxIaCbFRVN1N7VRAzksHuZcteXDazVT4j1t-ZA2gW7hv9NtEu7yPKFDx9LuBFBRmxNaV-_H0zWErl3pCTqW529gRuR6GvaUKKBH5LolArl9jnDkmiPqV5NAGf0j2wLPiM-fgQqhKSuyNSQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Fuji GFX 100 II · 45mm</span>
+<span class="text-[10px] font-mono-sm">16-BIT RAF</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-tint text-white text-[10px] font-mono-md flex items-center justify-center font-bold">ER</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Elena Rostova</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,120</span>
+</div>
+</div>
+</div>
+<!-- Tile 5: Horology Macro Escapement (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Extreme 2:1 macro photograph of a Swiss mechanical tourbillon balance wheel with hand-beveled titanium bridges, ruby bearings glistening under diffused studio strobe, captured on Canon EOS R5 with 100mm f/2.8L Macro lens focus stacked." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwMtnA4lCNKH0dkkY2jXFiPNj0Bg0JloMhXIuKshzjXCRT_dqaN9YZq46Sr9gXKCxFDgJvBcfWIdBjUMAcdjE0EgzDNEa9xRht8Pd5_3ypGyUfvGyf1lrK3nepI6dtbz9HtYCbqFX2PdzmQmTtIiaWzf-KTTpD2vJTbn0rYCRKTNzAEdgAXOIXoQSm8aRcOzWGzXuqbV-PhJFqR_5Pw5gf6Us5qzvvOAWWG7mRsQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Canon R5 · 100mm Macro</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">Stacked 42 frames</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-on-surface-variant text-white text-[10px] font-mono-md flex items-center justify-center font-bold">MC</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Marcus Chen</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>3,412</span>
+</div>
+</div>
+</div>
+<!-- Tile 6: Analog 35mm Grain Golden Hour (Tall 4:5) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Warm golden hour backlit wheat field shot on Kodak Portra 400 35mm film with authentic halation around sun flares, delicate analog dust specks, soft nostalgic organic grain, scanned on Noritsu optical scanner." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMRt8NXjCWKYrUCmyTC8UIU-mD1x2mzUx1K1ys2wsbkr9QUD7rqCWhTOo0kDinvqjvEY8PB7zb_yrRGNRoMcaWdVDYqe_D1z3Mv5UaVtVzLiyg2dYnrdNBqK35nAs8LIPN_s002nlJmZIAncsMVVjLRe4PIE-M9R3BOde0ONDl1j3W0qYibXmBKi3GXO8lPKfs-okFqwRaLceQoEzpi2TKyC5I7pWNTHW9zyDQKw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex items-center justify-between">
+<span class="bg-tertiary-container/90 px-1.5 py-0.5 rounded text-[10px] font-mono-sm uppercase">Analog Film</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica MP · Summicron 35mm</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">CB</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Chloe Beauchamp</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>876</span>
+</div>
+</div>
+</div>
+<!-- Tile 7: Minimalist Architecture Curves (Tall 3:4) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Minimalist whitewashed spiraling museum staircase interior in Madrid, soft diffused daylight cascading from skylight, delicate gradients of shadow and pure geometric rhythm, shot on Sony A7 IV with 24-70mm GM II." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIqtS21Sdd7slwbUgz6zIZf9eL7L7IN_b5giv-OGqJtqm_jElyfA1OYgmw-U-Xoe7G8UPY5i-NZuBzT2xxqW6aA0p-ONIA_suvZHmlcR4rMObz6pXug_itqf_XfedlIDlnpU4RsvESpu-00H0jTo6_blKd4wvXSor5ztr-YzO3jX19lWvxLMJRmovMIOwCtNJK6pXRtoXMKrsSMCwfIQivpGkVIIDKr5vInm0PmA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Sony A7 IV · 24mm f/5.6</span>
+<span class="text-[10px] font-mono-sm">ISO 100</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">NS</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Nikolai Solokov</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>643</span>
+</div>
+</div>
+</div>
+<!-- Tile 8: Desert Dunes Shadow Crest (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Namibian sand dunes at low sun angle, knife-edge dune crest dividing fiery ochre red illuminated sand from pitch black shadow side, fine sand ripples visible in extreme detail, Hasselblad medium format capture." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQC3XpEwSLOD-AXWSzUhgwO9qRkiXLcOo9sUWml93-Zyrkj4NRlrMeKk2E3TWHP2yPn2LI0dKcwPmjYO07m7q1r04Nfnwf_CkQwOyju-ZGa4vjnCRjDxHMUVmr6dyhp934-gM0TlTSHJgODQCwvwwPqanayoE-3H6qNatnQSblj_dgqj01b6pb5-_hwDHVd5iEqdXop1L-Gx8F8Xn1r-2BZkJUHqSqehRZh7D2qA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Hasselblad 907X · 45mm</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-secondary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">ZK</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Zainab Khan</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>1,438</span>
+</div>
+</div>
+</div>
+<!-- Tile 9: Street Rain Reflection (Tall 9:16) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[9/16] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Rainy night in Seoul with lone umbrella pedestrian crossing gleaming asphalt crosswalk, brake lights streaking red through wet lens droplets, bokeh orbs glowing in background, captured on Leica Q3 Summilux 28mm f/1.7." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJHa-_T2q7OVxjd66qefLrzi5zqiExRDX_2fgxDIOdput1uFxOXSIFlO3Y0qAG2fC-SWfjTt351XUxt9dlKTDBuBms-N5n-Zs0XhY3wZ3txL2Y8BUbkmQGeN1z3Vs44-we2nNDBIK-fnZqw_MHg7_O1FsAl2X9OTBlq5G41CXQ-lQ5V8d1PGvfX0kV-xIVv3ZSxVzBQex8hgzfOi6nhG6lOgu6Yw0ZINir33a4jg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica Q3 · 28mm f/1.7</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">DNG · 8K</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-tint text-white text-[10px] font-mono-md flex items-center justify-center font-bold">JH</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Jung-Ho Park</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>2,019</span>
+</div>
+</div>
+</div>
+<!-- Tile 10: Botanical Fern Cyanotype Shadow (Wide 4:3) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[4/3] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Monochrome deep cyan botanical study of wet fern fronds casting intricate fractal shadows on heavy cotton rag paper, photographic darkroom cyanotype aesthetic with rich Prussian blue tones." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Ha7NRkPI2WCB9SeSIp0wyRDODn-Q0Ub494zqmIbqrjD75i145rEtR3BQwxRW3OH0quY_-8oxk-LWF0XTeuWOvP8-1y2zHZ-fEIC6Kh9CHg11XM9WRFV9iaY_zEPv-UMqzlNSQm0h2MSBwY6riBnkVVAMWxCVsOKsms3zLiIvZ24Jt-FyyZIa54hJkv61X3zx0Pqjpfs2gYovyqcHYBuqiRFgN8lJwF16N846TQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Fuji X-T5 · 33mm f/1.4</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-secondary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">AL</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Astrid Lind</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>729</span>
+</div>
+</div>
+</div>
+<!-- Tile 11: High-Speed Water Droplet Impact (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="High-speed 1/16000th second optical capture of a single water droplet colliding with liquid surface, forming a pristine corona sculpture with perfect internal light refraction against pitch black background." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF_42QwL4lzQ4CS9qFifgWt2nRvhXMf37aMsCaYQmpi0YZTvkJGciksf28smrmlCS1xjiqKMBEZ8uNgM3ON-T24E4WAACZH_NA_XsE5ugct7-96MgMJGhebWVPJ-2I9HfzA3rAhcY6M7COGIjq5ocQ7zwa_u9g4T29KDKLgZOvCRCxZvkf91l41Ks3Rq0jNFB2-p_7bP3I0K02oLQJoPhvwdMjFo2xtY7x_M_35g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Nikon Z9 · 105mm MC</span>
+<span class="text-[10px] font-mono-sm">1/16000s</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">DV</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">David Vance</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,080</span>
+</div>
+</div>
+</div>
+<!-- Tile 12: Nordic Winter Cabin Horizon (Tall 3:4) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Solitary red architectural shelter in snowbound Tromso Norway, twilight blue hour sky transitioning to pale aurora borealis, crisp snow crystal crust in foreground, shot on Sony A1 with 20mm f/1.8 G." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq7c_Hh_im03nK9xAnIQbRDsCHH5nu5w4-FoYO2B6BAOMtgbkGiF566hGeOiRE-NGvpT-Vi0TNHtt6gK0sRLJE6mTqT7yR3bthGl0aVegVQDfKCUV6C_gm-0MkEUpltKdbHiVLl4OekTV2kmozA3eSVdtl2JS-iEE3HfrBDHEm8B3VWPCbQZ_BUbgS8yich2RUVt37jK4MR-MId9_Kf18BfZKB6bwU-0Mutlsj1Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Sony A1 · 20mm f/1.8</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">MW</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Marta Walczak</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>1,794</span>
+</div>
+</div>
+</div>
+<!-- Tile 13: Industrial Geometric Steel Girder (Tall 4:5) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Rusting industrial steel truss bridge cantilever against overcast white sky, geometric structural crosshatching, sharp mechanical rivets, rich monochrome silver-halide tonal gradient, Leica M Monochrom camera." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVFVmc1p8CPckmK1Nlnl81uwas7k3-zAGx0kdwSz5AASuKDHAXs3ZKNYoJ7WFf3jozwBJ5KvcFOIa82F4_c_tCilfVYBoGtDXEDZI9TOKrJhTL3AEgblBWefZPkxM1XYR58V-M5VdjBxnRKqSDmT6_mggWw5n3eWDlL-CGt4NozSxlM68IsjgwycchGiF96hRFmG8SGgmRErCw6lUSdRqO5nPknpyhwk2jfQMkgA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica M10M · 35mm APO</span>
+<span class="text-[10px] font-mono-sm">True B&amp;W</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-on-surface-variant text-white text-[10px] font-mono-md flex items-center justify-center font-bold">SL</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Soren Lindqvist</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>592</span>
+</div>
+</div>
+</div>
+<!-- Tile 14: Ceramicist Hands Clay Wheel (Wide 16:9) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Artisan ceramicist clay-spattered hands shaping an earthenware vase on a rotating pottery wheel, tactile raw mud textures, warm directional northern light, shot on Canon R5 with 50mm f/1.2." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAAfSrmSDP8652Vdg6NcbpaazuUnciHW2S-9DanMBVSq4ZT4RV3CfkPz1Pqy2d_9h0RFu9UU2iG5KoCE7t0tzNjYnU7OsD4LVR6RGwq7xPtewagPsgNA0OH0U3lGXHdbLHvxHdx3Gmv0CJA-8mq_ojaiWOroQ0HO5_cnxdp0vmLCKD6GPcpqnexVjaU3WLXHd9B42K6tZzVitYd3D1ptNN45j9ZDrBPeym1Fggng"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Canon R5 · 50mm f/1.2</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">CB</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Chloe Beauchamp</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,310</span>
+</div>
+</div>
+</div>
+<!-- Tile 15: Volcanic Obsidian Glass Iceland (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Macro detail of black volcanic obsidian glass in Icelandic lava field with turquoise meltwater vein flowing across surface, mirror reflections and prismatic micro fractures, medium format Hasselblad capture." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN2fDCN4uL_HgB1RhoDWmk9buJjDJwKAH7FIvEH6MHbSFBIw-1olJWExri1tIbW0OulP_r22mbwnvU198svI9JcDToa3QjykByyMk3S145AkaHFGrTrE5_GuKx9BYpUAojqTdipPmUwOIUfZAlGnXe92DVAZLc0mGMX_u2ChhNO-GyIzzpeEgu6e91JEB2k-uZf_8ylD-amXjWL8Oq55B4mR2r2UlMHd6kU-nZYw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Hasselblad X2D · 90mm</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">3FR RAW</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-tint text-white text-[10px] font-mono-md flex items-center justify-center font-bold">ER</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Elena Rostova</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>2,870</span>
+</div>
+</div>
+</div>
+<!-- Tile 16: Cinematic Cine-Lens Flare anamorphic (Wide 2.39:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[21/9] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Horizontal blue streak anamorphic lens flare cutting across cinematic vintage convertible driving on Route 66 at dusk, deep ultramarine twilight horizon and warm dashboard illumination." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBanF0mizcLPwEFFXQbpIlRXIxExYaaMelmeRJL9vjwLtDOj_43T7fujIq7_LlApakJ2fuIubHlnmPAqapMUQ5eBdBKgJluQ3LzIJQfS-PoqRUExpnXggJSnWLGkBMmZZTbFhKhpQDtvhyOImIJkkj8QaJ5Fm1YydmFNyha8mcjb8dOkqsLDrO9AQijXHY6sUIYLZvu4PKqGvG4gAn-6C1IO71Fbo1DEZmOPL9eRg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Sony FX3 · 50mm T2.1 Anamorphic</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">MC</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Marcus Chen</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>988</span>
+</div>
+</div>
+</div>
+<!-- Tile 17: Deep Sea Bioluminescent Jellyfish (Tall 9:16) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[9/16] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Deep ocean pelagic jellyfish glowing with phosphorescent cyan and magenta bioluminescence against pitch black abyss, translucent bell membrane and fine fringed tentacles rendered with ultra sharp optical clarity." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpux4qJ1hSrxrQ9hybZU43sCv0Vc0qA7rzy8Amjx2zLygPCKZRcs7JvfIjxkeFKQUIoSqYflniCLsfKC9MRtbOWAvwPD9jS6MlldyU1n0q-BAMgfFyYEcUd-sKjWwvj88VE3AeYJf4eTZsIJnFDaPWbYqGjEaRyzXKX4z9-rnfq1cN3hRUitb0PFsaqLSLCfj2wS0ZTdwcwEvt9G2vGMkjdWieJpkRzj1n9AbFtg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Nikon Z8 · 60mm Micro</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">ISO 6400</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">ZK</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Zainab Khan</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>3,195</span>
+</div>
+</div>
+</div>
+<!-- Tile 18: Kyoto Bamboo Grove Geometry (Tall 3:4) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Dense vertical green bamboo stalks in Arashiyama Kyoto reaching towards sky, subtle misty fog diffusing the overhead canopy light, quiet Zen atmosphere, shot on Fujifilm GFX 50S II with 63mm f/2.8." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwsXGQi73_dUoc6nd579WpkvMuiR1W1g1jCHCunBtUcJ6lm3IW7Irm4VgJGrTxrAKsHhauDkPpyoMFpPDQM61PV4uTOPY7a6T0IS8My2QXejRqrNRj0Qy6yT9S33ik4cVadD2rxb0sYVe_tI_fYY0NjPT_akO4QZ8XA2n2LX1htU7rs5Pegzf5oy7X8opSihvkNg6zG3UB5WT1aTld_bfp2sxnrJ3zC_g7gr3usQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Fuji GFX 50S · 63mm</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">KT</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Kaito Tanaka</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,640</span>
+</div>
+</div>
+</div>
+<!-- Tile 19: Solar Eclipse Corona (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Astronomical totality of solar eclipse revealing the pearlescent ethereal solar corona filaments against deep indigo space, ruby red solar prominences along lunar limb, shot with apochromatic refractor telescope." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMWqSiFZ3JkKiUkYlEiiCiwIkdmZpVhpPWUAc0-ISP-NLTmeiG6bWTOXiTwfmeZwxTaUW3ZAl_ZUnwgTKWIk_BpknNfXUsEy4I6vtATGU0A81-AZMAXszZolpJgFqerIFnc0qh9RPB4_zdWdfYKl2mE_lk_jizIu9C5477ljOGNn2GyWTrQO_1YzTOTaYc5UZTuPDPw7q-Dnk8t7yeTLKMWAaNH6VeR0GpcEV6Yw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Takahashi FSQ · 530mm</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">HDR Composite</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-secondary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">DV</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">David Vance</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>4,510</span>
+</div>
+</div>
+</div>
+<!-- Tile 20: Monochromatic High-Key Fashion Silhouette (Tall 4:5) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="High-key black and white editorial silhouette of an haute couture gown flowing in wind against stark seamless cyclorama, extreme sharp perimeter contour lines, Leica S3 medium format camera capture." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXzfMdU-b9izrI9JS52QGurvYNpKhF_iEmdmgvvcOUGdrb_7OWA0kGKTwU0MAOa88DtaU32qpSU4ZJEmsYRi32CJkODKuk-KEUTYU8WpDZ1tidZKiylYz62-pkAU4tNHNZWhvmeAeQ3ttBUmiF5JYPmvqi7w0MnVUhAniLIgmdQz_WQltNEtv6KVsWFxOTOiOWIbXjcEmB4nTn8WRWgK8Ds9r2_syONFhlyfeCXg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica S3 · 70mm Summarit</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">AD</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Amara Diallo</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>890</span>
+</div>
+</div>
+</div>
+<!-- Tile 21: Old Havana Car Patina (Wide 4:3) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[4/3] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Weathered teal 1957 classic American car fender parked against peeling coral wall in Havana, aged metallic chrome reflections, Caribbean tropical afternoon light, shot on Fujifilm X-Pro3 with Classic Chrome film simulation." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2AbUFDjaglTN-wBiDHA2OpmQdKRGtlV0fqj81249YulATvbJZojrrl1Vb7E5kWCmdDLtKE4QO7_DUNNazB0JTQd4J-NyKDLMomHmewg90uYxq40hmoQw9f6hiC18oLvue6w5zQP46mlx2LwP7nkwwkrxuzKbf7R1y7vqkK8nAbrkwidksdSIgyN1yXjBM7xjyIkekkS9aPHc9vSvvLDrxEhIDTXA6qEmrAurzdQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Fuji X-Pro3 · 23mm f/2</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-surface-tint text-white text-[10px] font-mono-md flex items-center justify-center font-bold">AL</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Astrid Lind</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,140</span>
+</div>
+</div>
+</div>
+<!-- Tile 22: High Altitude Stratosphere Curve (Wide 16:9) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Earth limb curve seen from 70,000 feet cockpit window, thin electric cobalt atmospheric layer transitioning into cold black vacuum of space, blinding sun glare refracting across polarized glass canopy." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNACfNUEEDej2MMoYRbT77Juc0HaM1RAHlmOmZIcbLyPPgrmAV_OOymwkPnjFDaM-0WVm1vcgw-mSHGhGS3Vsy2iuCylsw5cP2yB-8f4LDKle_ijgkd4qaAKrgoAD7dJBnd4UmZc4Ze9-erb33CMjaU3ILnn-LUbktGTmrrObbitFnMAxBoeovm9Ff5FW6-Lx0LfGyeUbmqfnWFvd5h0DrUNaxyahdWgDj1XzW9Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Sony A7R V · 14mm GM</span>
+<span class="text-[10px] font-mono-sm text-primary-fixed-dim">FL700 · 1/8000s</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-on-surface-variant text-white text-[10px] font-mono-md flex items-center justify-center font-bold">NS</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Nikolai Solokov</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>3,890</span>
+</div>
+</div>
+</div>
+<!-- Tile 23: Minimalist Teahouse Light Spill (Square 1:1) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-square bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Traditional Japanese tatami room with shoji paper screen casting geometric grid shadow, single ceramic flower vase with blooming plum blossom, quiet wabi-sabi aesthetics, Leica M11 with Summilux 35mm." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb0P0Wh_Z4M0qL_8qcCKV5CbJPkXnwLNWKQz23Rx94aVbKRW1UNpaNtakKjhAgnvJqLTwP_NlLK7FAADnlmhiqj76SH1_N4khYIYJ2_RyROuNBIlsUJ9gfPityH_1YvjawSyUn5W55iAFKorO0-LGeyYYwlC3iemSwTVpjgtc4-ug9XZd0UNHSMFMds7cra3bieOt81p5dRTuXiHqCjXlAU5azpZI3WJm83z4gng"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Leica M11 · 35mm f/1.4</span>
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-primary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">KT</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Kaito Tanaka</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px]">favorite</span>
+<span>1,512</span>
+</div>
+</div>
+</div>
+<!-- Tile 24: High-Contrast Urban Metro Transit (Tall 9:16) -->
+<div class="break-inside-avoid mb-3 group relative bg-[#121622] border border-[#202738] hover:border-primary/50 rounded shadow-md overflow-hidden transition-all duration-200">
+<div class="relative overflow-hidden aspect-[9/16] bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" data-alt="Motion blurred underground subway train rushing past tiled platform station in Berlin, commuter waiting patiently on bench in sharp stillness, high shutter speed differential creating intense cinematic dynamic tension." loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7feqfSDjECZsidqoFgKHoWdH4NQ59yHRNa2heHX8K_y-EhXHsnRV7b-KJRjiZxz6fJlZtteX84mvi9XHs5JCFYar-dZMMNEULjy4Idg9FS3s2Z44Wlx_A868fBQEi6vtEHC7pMHv-dAMFroBpNeNDvi0bbWrRan3jkbyuj2aYxl0smsod0cufj6LsfD8exWEsk5dFYKuWXE1-b_HYwi1Kr-QNCSCinfQqKYaBoQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-between p-space-sm text-white">
+<div class="flex justify-end">
+<button class="w-7 h-7 rounded-full bg-inverse-surface/70 hover:bg-primary flex items-center justify-center text-white transition-colors" type="button">
+<span class="material-symbols-outlined text-[15px]">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-mono-sm bg-black/60 px-1.5 py-0.5 rounded">Canon R5 · 28mm f/2.8</span>
+<span class="text-[10px] font-mono-sm">1/4s ND8</span>
+</div>
+</div>
+</div>
+<div class="p-2 flex items-center justify-between bg-[#121622] border-t border-[#1d2332]">
+<div class="flex items-center gap-1.5 min-w-0">
+<div class="w-5 h-5 rounded-full bg-tertiary text-white text-[10px] font-mono-md flex items-center justify-center font-bold">MW</div>
+<span class="font-headline-sm text-[12px] text-on-surface truncate">Marta Walczak</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-mono-sm text-[11px]">
+<span class="material-symbols-outlined text-[13px] text-tertiary">favorite</span>
+<span>2,105</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Pagination & Stream Bar -->
+<footer class="w-full px-space-xl py-space-md bg-[#0e121b] border-t border-[#1e2535] flex flex-col sm:flex-row items-center justify-between gap-space-md shadow-sm"><div class="flex items-center gap-space-md text-[#8d919b] font-mono-sm text-mono-sm"><span class="inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_#a8c8ff]"></span>Displaying <strong class="text-[#f1f4f9] font-semibold">1–48</strong> of <strong class="text-[#f1f4f9] font-semibold">54,210</strong> captures</span><span class="hidden md:inline text-[#2e374a]">•</span><span class="hidden md:inline text-primary/80">Auto-refresh stream active</span></div><div class="flex items-center gap-space-sm"><button class="h-9 px-space-xl inline-flex items-center justify-center gap-space-xs bg-primary text-[#002955] font-headline-sm text-body-md font-semibold rounded shadow-sm hover:bg-[#c0d8ff] transition-colors" id="load-more-btn" type="button"><span class="material-symbols-outlined text-[18px]">add_circle</span><span>Load More Captures</span></button><kbd class="hidden sm:inline-block px-2 py-1 bg-[#161c28] border border-[#273247] font-mono-sm text-mono-sm text-[#8d919b] rounded select-none">SPACE</kbd></div><div class="flex items-center gap-space-md text-[#8d919b] font-mono-sm text-mono-sm"><span class="text-[#a8c8ff]">SERVER LATENCY: 22ms</span><button class="hover:text-primary transition-colors flex items-center gap-1 text-[#8d919b]" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" type="button"><span class="material-symbols-outlined text-[16px]">arrow_upward</span><span>TOP</span></button></div></footer>
+</div>
+<script>
+  // Dynamic view density toggle
+  const standardBtn = document.getElementById('view-standard');
+  const denseBtn = document.getElementById('view-dense');
+  const gallery = document.getElementById('gallery-masonry');
+  const loadMoreBtn = document.getElementById('load-more-btn');
+
+  if (standardBtn && denseBtn && gallery) {
+    denseBtn.addEventListener('click', () => {
+      gallery.className = 'columns-2 sm:columns-3 md:columns-4 lg:columns-6 xl:columns-8 gap-2 [column-fill:_balance]';
+      denseBtn.className = 'px-space-sm py-1 bg-surface-container-lowest text-on-surface shadow-sm rounded-sm font-headline-sm text-body-sm flex items-center gap-1';
+      standardBtn.className = 'px-space-sm py-1 text-secondary hover:text-on-surface rounded-sm font-headline-sm text-body-sm flex items-center gap-1 transition-colors';
+    });
+
+    standardBtn.addEventListener('click', () => {
+      gallery.className = 'columns-1 sm:columns-2 md:columns-3 lg:columns-4 xl:columns-6 gap-3 [column-fill:_balance]';
+      standardBtn.className = 'px-space-sm py-1 bg-surface-container-lowest text-on-surface shadow-sm rounded-sm font-headline-sm text-body-sm flex items-center gap-1';
+      denseBtn.className = 'px-space-sm py-1 text-secondary hover:text-on-surface rounded-sm font-headline-sm text-body-sm flex items-center gap-1 transition-colors';
+    });
+  }
+
+  // Quick spacebar navigation for "Load More"
+  window.addEventListener('keydown', (e) => {
+    if (e.code === 'Space' && e.target === document.body) {
+      e.preventDefault();
+      if (loadMoreBtn) {
+        loadMoreBtn.classList.add('scale-95');
+        setTimeout(() => loadMoreBtn.classList.remove('scale-95'), 150);
+      }
+    }
+  });
+</script></main><footer class="w-full bg-[#0a0d14] border-t border-[#1b2230] py-space-xl"><div class="w-full px-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md text-[#6e7787] font-mono-sm text-mono-sm"><div><span class="text-[#8d919b]">PHOTON TECHNICAL GALLERY // OPTICAL BENCH INTERFACE v2.4 (DARKROOM MODE)</span></div><div class="flex items-center gap-space-lg"><a class="hover:text-[#f1f4f9] transition-colors" href="#">TELEMETRY</a><a class="hover:text-[#f1f4f9] transition-colors" href="#">EXIF PROTOCOL</a><a class="hover:text-[#f1f4f9] transition-colors" href="#">LICENSING</a><a class="hover:text-[#f1f4f9] transition-colors" href="#">PRIVACY</a></div><div><span>© 2024 PHOTON COMPUTATIONAL LABS</span></div></div></footer><div class="fixed inset-0 z-50 flex items-center justify-center p- space-sm md:p-space-lg bg-black/80 backdrop-blur-md animate-in fade-in duration-200" id="exif-modal-backdrop"><div class="relative w-full max-w-6xl max-h-[92vh] flex flex-col bg-[#0f131c] border border-[#242e42] rounded-xl shadow-2xl overflow-hidden text-[#dfe2ef]"><!-- Modal Header / Telemetry Bar --><div class="px-space-md py-2.5 bg-[#141925] border-b border-[#202738] flex flex-wrap items-center justify-between gap-space-sm shrink-0"><div class="flex items-center gap-space-sm min-w-0"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[20px]">view_in_ar</span><div class="flex flex-col"><div class="flex items-center gap-2"><span class="font-mono-md text-[13px] font-semibold text-[#f1f4f9] tracking-tight">RAW_9824_ACEScc_D65.DNG</span><span class="px-1.5 py-0.5 rounded bg-emerald-400/10 border border-emerald-400/30 text-emerald-400 text-[10px] font-mono-sm uppercase tracking-wider font-semibold">CALIBRATED</span></div><span class="text-[11px] font-mono-sm text-[#8d919b]">Asset ID: 0x9F4C-8421 // Shinjuku Nocturne Series #04</span></div></div><div class="hidden md:flex items-center gap-1.5 pl-space-sm border-l border-[#273247]"><span class="px-1.5 py-0.5 rounded bg-[#1e2536] border border-[#2b354b] text-[10px] font-mono-sm text-primary">14-BIT UNCOMPRESSED</span><span class="px-1.5 py-0.5 rounded bg-[#1e2536] border border-[#2b354b] text-[10px] font-mono-sm text-[#bdc7d7]">ACEScc / D65</span><span class="px-1.5 py-0.5 rounded bg-[#1e2536] border border-[#2b354b] text-[10px] font-mono-sm text-[#bdc7d7]">9504 × 6336 · 60.2 MP</span></div></div><div class="flex items-center gap-space-xs"><button class="h-7 px-2.5 inline-flex items-center gap-1 rounded bg-[#1b2232] border border-[#2b354b] text-[#bdc7d7] hover:text-[#f1f4f9] hover:bg-[#222a3d] font-mono-sm text-[11px] transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">content_copy</span><span class="hidden sm:inline">Copy JSON</span></button><button class="h-7 px-2.5 inline-flex items-center gap-1 rounded bg-[#1b2232] border border-[#2b354b] text-[#bdc7d7] hover:text-[#f1f4f9] hover:bg-[#222a3d] font-mono-sm text-[11px] transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">tune</span><span class="hidden sm:inline">Grading Suite</span></button><button class="h-7 px-2.5 inline-flex items-center gap-1 rounded bg-primary text-[#002955] hover:bg-[#c0d8ff] font-mono-sm text-[11px] font-semibold transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[14px]">download</span><span>Download DNG</span></button><div class="pl-1 border-l border-[#242e42]"><button class="w-7 h-7 rounded flex items-center justify-center text-[#8d919b] hover:text-[#f1f4f9] hover:bg-[#1f2638] transition-colors" onclick="document.getElementById('exif-modal-backdrop').remove()" title="Close Inspector (Esc)" type="button"><span class="material-symbols-outlined text-[18px]">close</span></button></div></div></div><!-- Modal Workspace Split View --><div class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-0 overflow-y-auto lg:overflow-hidden"><!-- Left 7-cols: High-Res Inspection Canvas & Loupe (60%) --><div class="lg:col-span-7 relative bg-[#090c13] flex flex-col items-center justify-center p-space-md border-b lg:border-b-0 lg:border-r border-[#202738] overflow-hidden min-h-[380px] lg:min-h-[580px]"><!-- Viewport Controls Floating Bar --><div class="absolute top-3 left-3 right-3 z-20 flex items-center justify-between pointer-events-none"><div class="pointer-events-auto flex items-center gap-1 p-0.5 rounded bg-[#121622]/90 backdrop-blur-md border border-[#242e42] shadow-md font-mono-sm text-[11px]"><button class="px-2 py-0.5 rounded bg-primary text-[#002955] font-semibold" type="button">FIT</button><button class="px-2 py-0.5 rounded text-[#8d919b] hover:text-[#dfe2ef] hover:bg-[#1a2130] transition-colors" type="button">100% (1:1)</button><button class="px-2 py-0.5 rounded text-[#8d919b] hover:text-[#dfe2ef] hover:bg-[#1a2130] transition-colors" type="button">200% LOUPE</button></div><div class="pointer-events-auto flex items-center gap-1 p-0.5 rounded bg-[#121622]/90 backdrop-blur-md border border-[#242e42] shadow-md font-mono-sm text-[11px]"><button class="px-2 py-0.5 rounded text-[#8d919b] hover:text-[#dfe2ef] flex items-center gap-1" type="button"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>ZEBRA</span></button><button class="px-2 py-0.5 rounded text-[#8d919b] hover:text-[#dfe2ef] flex items-center gap-1" type="button"><span class="material-symbols-outlined text-[13px]">palette</span><span>FALSE COLOR</span></button><button class="px-1.5 py-0.5 rounded text-primary hover:bg-[#1a2130]" type="button"><span class="material-symbols-outlined text-[15px]">crop_free</span></button></div></div><!-- Main Photo Canvas with Active Inspection Loupe Ring --><div class="relative max-w-full max-h-full flex items-center justify-center group cursor-crosshair"><img alt="Full-resolution calibration inspection preview" class="max-h-[500px] w-auto object-contain rounded border border-[#1d2433] shadow-lg select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClxmk-L0ns5XXSYYUuN0iTezRg-MNOYhUCUZAoy5GYvbdxLF7ZtJbhaAvV1F9daVMfTdfTfmvlKfxKJCacExqGpFJ_bRTeenzwRSdB3RgKlCjzVKztgPWu_FLixcEY5acn7KUzE5ob9hbhVuzrsdHVxm6dVo8IPXkvYlJmmSh27BFaeI3HhXwNcH9mJLu0gB8Wymh5RuTRuJt_EvyLkgSx6UZ6odJ0_cdTJWMNFg"/><!-- Optical Target Reticle Overlay --><div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-28 h-28 rounded-full border border-primary/80 ring-2 ring-primary/20 pointer-events-none shadow-[0_0_15px_rgba(168,200,255,0.35)] flex items-center justify-center"><div class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></div><div class="absolute -top-5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded bg-black/80 border border-primary/40 text-[9px] font-mono-sm text-primary uppercase tracking-widest whitespace-nowrap">100% Loupe Spot</div><div class="absolute -bottom-5 left-1/2 -translate-x-1/2 px-1 py-0.2 rounded bg-black/80 text-[8px] font-mono-sm text-[#8d919b]">RGB: 42, 188, 214</div></div></div><!-- Floating RGB Optical Histogram Panel (Bottom-Left) --><div class="absolute bottom-3 left-3 z-20 w-52 p-2 rounded bg-[#0f131c]/90 backdrop-blur-md border border-[#242e42] shadow-xl text-white font-mono-sm pointer-events-auto"><div class="flex items-center justify-between text-[10px] text-[#8d919b] pb-1 border-b border-[#1f2638] mb-1.5"><span class="font-semibold text-primary flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">equalizer</span>RGB PARADE</span><span class="text-[9px]">EV 0 / 14.8 STOPS</span></div><!-- SVG Optical Histogram Waveform --><div class="h-12 w-full flex items-end relative overflow-hidden bg-[#07090f] rounded"><svg class="w-full h-full preserve-3d" preserveaspectratio="none" viewbox="0 0 100 40"><path d="M0 40 L10 36 L25 32 L35 18 L45 22 L55 12 L70 28 L85 10 L95 24 L100 40 Z" fill="#355f9a" fill-opacity="0.45"></path><path d="M0 40 L12 38 L30 24 L42 16 L50 20 L65 8 L80 18 L90 6 L100 40 Z" fill="#a8c8ff" fill-opacity="0.55"></path><path d="M0 40 L8 34 L20 28 L38 12 L52 14 L68 6 L82 14 L94 4 L100 40 Z" fill="#34d399" fill-opacity="0.35"></path></svg><div class="absolute inset-0 flex justify-between px-1 items-end text-[8px] text-[#6e7787] select-none pointer-events-none"><span>0</span><span>64</span><span>128</span><span>192</span><span>255</span></div></div><div class="flex items-center justify-between text-[9px] text-[#8d919b] pt-1"><span>SHADOW CLIP: 0.02%</span><span>HL CLIP: 0.00%</span></div></div><!-- Bottom Right Sensor Info --><div class="absolute bottom-3 right-3 z-20 hidden sm:flex items-center gap-1.5 px-2 py-1 rounded bg-[#0f131c]/90 backdrop-blur-md border border-[#242e42] text-[10px] font-mono-sm text-[#8d919b]"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>FOCAL DISTANCE: 1.84m</span></div></div><!-- Right 5-cols: EXIF & Optical Telemetry Inspector (40%) --><div class="lg:col-span-5 bg-[#121622] flex flex-col justify-between overflow-y-auto max-h-[620px]"><div class="p-space-md space-y-space-md"><!-- 1. Primary Exposure Matrix (Pill Blocks) --><div class="bg-[#161c28] border border-[#242e42] rounded-lg p-2.5"><div class="text-[10px] font-mono-sm uppercase tracking-wider text-primary font-semibold mb-2 flex items-center justify-between"><span>Optical Exposure Telemetry</span><span class="text-[9px] text-[#8d919b]">EXIF 2.32 SPEC</span></div><div class="grid grid-cols-4 gap-1.5 text-center font-mono-sm"><div class="bg-[#0f131c] border border-[#202738] rounded p-1.5"><span class="block text-[9px] text-[#8d919b] uppercase">Shutter</span><strong class="block text-[13px] text-[#f1f4f9] font-bold mt-0.5">1/250s</strong></div><div class="bg-[#0f131c] border border-[#202738] rounded p-1.5"><span class="block text-[9px] text-[#8d919b] uppercase">Aperture</span><strong class="block text-[13px] text-primary font-bold mt-0.5">f/0.95</strong></div><div class="bg-[#0f131c] border border-[#202738] rounded p-1.5"><span class="block text-[9px] text-[#8d919b] uppercase">Base ISO</span><strong class="block text-[13px] text-[#f1f4f9] font-bold mt-0.5">ISO 400</strong></div><div class="bg-[#0f131c] border border-[#202738] rounded p-1.5"><span class="block text-[9px] text-[#8d919b] uppercase">EV Comp</span><strong class="block text-[13px] text-emerald-400 font-bold mt-0.5">-0.3 EV</strong></div></div><div class="mt-2 pt-2 border-t border-[#1f2638] flex items-center justify-between text-[11px] font-mono-sm text-[#bdc7d7]"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">camera</span>50.0mm Prime (35mm Equiv)</span><span class="text-[#8d919b]">Metering: Center-Weighted</span></div></div><!-- 2. Hardware & Optical Bench Spec --><div class="space-y-1.5"><div class="text-[10px] font-mono-sm uppercase tracking-wider text-[#8d919b] font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-primary">memory</span><span>Sensor &amp; Hardware Spec</span></div><div class="bg-[#161c28] border border-[#202738] rounded-lg divide-y divide-[#1e2536] text-[11px] font-mono-sm"><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Camera System</span><span class="font-medium text-[#f1f4f9]">Leica M11 (Type 2416)</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Lens Assembly</span><span class="font-medium text-[#dfe2ef]">Noctilux-M 50mm f/0.95 ASPH.</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Sensor Architecture</span><span class="text-[#dfe2ef]">36 × 24 mm BSI CMOS (Dual-Gain)</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Pixel Pitch / Size</span><span class="text-[#dfe2ef]">3.76 µm · Triple Resolution Sensor</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Shutter Mechanism</span><span class="text-[#dfe2ef]">Electronic Curtain (1/16,000s max)</span></div></div></div><!-- 3. Color Science & Dynamic Range Profile --><div class="space-y-1.5"><div class="text-[10px] font-mono-sm uppercase tracking-wider text-[#8d919b] font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-primary">gradient</span><span>Color Science &amp; Radiometry</span></div><div class="bg-[#161c28] border border-[#202738] rounded-lg divide-y divide-[#1e2536] text-[11px] font-mono-sm"><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Color Space Profile</span><span class="text-primary font-semibold">ACEScc Wide Gamut (IDT: Leica-M11)</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">White Balance / Tint</span><span class="text-[#dfe2ef]">4850K · Tint: -4 (Target: Cyan-Tungsten)</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Captured DR Latitude</span><span class="text-emerald-400 font-medium">15.1 EV Stops Captured</span></div><div class="p-2 flex items-center justify-between"><span class="text-[#8d919b]">Noise Floor SNR</span><span class="text-[#dfe2ef]">46.4 dB @ ISO 400 (Clean Band)</span></div></div></div><!-- 4. Location Telemetry & Geostamp --><div class="space-y-1.5"><div class="text-[10px] font-mono-sm uppercase tracking-wider text-[#8d919b] font-semibold flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-primary">pin_drop</span><span>Spatial Geotag &amp; Timecode</span></div><div class="bg-[#161c28] border border-[#202738] rounded-lg p-2 flex items-center justify-between gap-space-sm text-[11px] font-mono-sm"><div class="space-y-0.5"><div class="text-[#f1f4f9] font-medium flex items-center gap-1"><span class="material-symbols-outlined text-[13px] text-tertiary">near_me</span><span>35°41'37.8"N 139°42'03.2"E</span></div><div class="text-[#8d919b] text-[10px]">Kabukicho 1-Chome, Shinjuku, Tokyo · Alt: 41m</div></div><span class="px-2 py-1 rounded bg-[#0f131c] border border-[#273247] text-[10px] text-primary font-mono-sm shrink-0">UTC+09:00</span></div></div></div><!-- 5. Curator & Cryptographic Attribution Bar --><div class="p-space-md bg-[#0e121b] border-t border-[#1e2535] flex items-center justify-between text-[11px] font-mono-sm"><div class="flex items-center gap-2"><div class="w-6 h-6 rounded-full bg-primary-container text-white text-[10px] font-mono-md flex items-center justify-center font-bold">KT</div><div><span class="text-[#f1f4f9] font-medium block leading-tight">Kaito Tanaka</span><span class="text-[10px] text-[#8d919b]">CC BY-NC 4.0 Studio RAW</span></div></div><div class="text-right"><span class="text-[9px] text-[#8d919b] block">SHA-256 HASH</span><span class="text-[10px] text-primary/80 font-mono-sm tracking-tighter">8f7a...390d</span></div></div></div></div></div></div></body></html>

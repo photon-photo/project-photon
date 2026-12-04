@@ -1,0 +1,52 @@
+{
+  "name": "project-photon",
+  "version": "0.1.1",
+  "description": "A mono repo for the Photonic Suite of apps, including Photon Camera and Photon Web Gallery project",
+  "author": " https://github.com/modster",
+  "homepage": "https://github.com/modster/project-photon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/modster/project-photon.git"
+  },
+  "bugs": {
+    "url": "https://gihub.com/modster/project-photon/issues"
+  },
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "photon",
+    "photonic",
+    "camera",
+    "web gallery"
+  ],
+  "license": "TODO",
+  "scripts": {
+    "ready": "vp check && vp run -r test && vp run -r build",
+    "dev": "vp run photon-web-gallery#dev",
+    "lint": "TODO",
+    "format": "TODO",
+    "test": "TODO",
+    "build": "TODO",
+    "version": "TODO"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "^0.1.0",
+    "oxlint": "^1.94.0",
+    "oxlint-tsgolint": "^7.0.2007",
+    "tsrs": "0.25.0-ts7.1.0-beta",
+    "vite-plus": "catalog:"
+  },
+  "dependencies": {
+    "@google/design.md": "^0.4.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.21.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
