@@ -1,0 +1,44 @@
+- [ ] Install `Vite+` CLI both locally (as a dev dependency) and globally.
+- [ ] Set up `Oxc` environment for linting and formatting.
+- [ ] Install `Expo` CLI is globally. (I need to double check the dependencies first)
+- [x] Install `Node.js` is installed globally.
+- [ ] Ensure the monorepo structure is correctly set up.
+- [ ] Check scripts are correctly set up and ready:
+    - [ ] Check `root` scripts:
+        - [ ] "ready": "vp check && vp run -r test && vp run -r build",
+        - [ ] "dev": "vp run photon-web-gallery#dev",
+        - [ ] "lint": "TODO",
+        - [ ] "format": "TODO",
+        - [ ] "test": "TODO",
+        - [ ] "build": "TODO",
+        - [ ] "version": "TODO"
+    - [ ] Check `cloudflare-image` scripts:
+        - [ ] "build": "vp pack",
+        - [ ] "dev": "vp pack --watch",
+        - [ ] "test": "vp test",
+        - [ ] "check": "vp check",
+        - [ ] "prepublishOnly": "vp run build"
+    - [ ] Check `google-auth/` scripts:
+        - [ ] "build": "vp pack",
+        - [ ] "dev": "vp pack --watch",
+        - [ ] "test": "vp test",
+        - [ ] "check": "vp check",
+        - [ ] "prepublishOnly": "vp run build"
+    - [ ] Check `photon-web-gallery/`
+        - [ ] "dev": "vp dev",
+        - [ ] "build": "tsc && vp build",
+        - [ ] "preview": "vp preview"
+        - [ ] "test": "vp test"
+        - [ ] "check": "vp check"
+        - [ ] "prepublishOnly": "vp run build"
+    - [ ] Check `photon-camera/` scripts:
+        - [ ] TODO
+        - [ ] TODO
+        - [ ] TODO
+        - [ ] TODO
+        - [ ] TODO
+    - [ ] Check all README.md files for accuracy and completeness.
+        - [ ] Apps should link to the root README.md file.
+        - [ ] Packages should link to the repos that depend on them in their respective README.md files.
+
+---

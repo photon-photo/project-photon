@@ -1,0 +1,3 @@
+- [ ] use [repository-open-graph-template](repository-open-graph-template/repository-open-graph-template.png) to design repo card
+- [ ] make an `svg` header with our logo for README.md
+- [ ] 

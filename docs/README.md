@@ -6,6 +6,7 @@ For Agents, Contributors, and Developers working on Project Photon, this documen
 - [Overview](#overview)
 - [Project Structure](#project-structure)
 - [Development Setup](#development-setup)
+- [Deployment](Deployment.md)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -13,9 +14,8 @@ For Agents, Contributors, and Developers working on Project Photon, this documen
 
 Project Photon is a monorepo that leverages `Vite+` for build and development tooling. It includes multiple packages and applications, such as the `Photon Camera` which uses `React Native`. Our users are creators who generate and manage visual content, and Project Photon provides them with the tools and infrastructure to prove thier work was made 'by human hands' in a verifiable and transparent manner. There has been much interest lately in ensuring the authenticity and provenance of digital content, and Project Photon addresses this need effectively. 
 
-![note]
-We are not against the use of artificial intelligence, in fact we use it every day to make our lives better. The market demand Human made art, and the customer is always right, so that's what we give them.
-
+> [!note]
+> We are not against the use of artificial intelligence, in fact we use it every day to make our lives better. The market demands Human made art, and since the customer is always right, that's what we give them. 🤷‍♂️
 
 ## Project Structure
 
@@ -64,7 +64,13 @@ To set up the development environment for Project Photon, follow these steps:
 - [Project Photon GitHub Repository](https://github.com/your-username/project-photon)
 - [Oxc Linting setup](https://oxc.rs/docs/guide/usage/linter/editors.md)
 - [Oxc Formatting setup](https://oxc.rs/docs/guide/usage/formatter/editors.md)
-- [Void0](https://void0.com)
+- [Void0](https://void.cloud/) 
+- [Using Void with Coding Agents](https://void.cloud/integrations/agents.md)
+    - [node_modules/void0/guide/quickstart.md](node_modules/void0/guide/quickstart.md)
+    - [node_modules/void0/reference/cli.md](node_modules/void0/reference/cli.md)
+- [android_architecture.md](android_architecture.md)
+- [TODO.md](TODO.md)
+
 ## License
 
 Project Photon is licensed under the `GNU Public License v3.0`. See the `LICENSE` file in the root of the repository for more details.
