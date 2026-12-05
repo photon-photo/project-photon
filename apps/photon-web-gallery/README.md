@@ -1,6 +1,6 @@
-/[[apps]]/[[photon-web-gallery]]/[[README.md]]
+# Photon Web Gallery
 
-Photon Web Gallery is a platform for showcasing media files created with Photon Camera, ensuring authenticity and integrity through cryptographic hashing.
+Photon Web Gallery is a platform for showcasing media files created with Photon Camera. It ensures authenticity and integrity through cryptographic hashing.
 
 ## Features
 
