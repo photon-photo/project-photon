@@ -12,8 +12,3 @@ Photon Web Gallery is a platform for showcasing media files created with Photon 
 - Deploys to Cloudflare Pages/Workers. TLD: [photonphoto.app](https://photonphoto.app)
 
 ---
-TODO:
-- [ ] configure email
-	- [x] recieve
-	- [ ] send
-	- [ ] smtp

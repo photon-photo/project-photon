@@ -82,10 +82,6 @@ PS C:\Users\greeffer\Projects\project-photon> vpx void init
 
 ### GitHub Actions Cloudflare deploy
 
-TODO: 
-- [ ] Add instructions for setting up GitHub Actions to deploy the project to Cloudflare.
-- [ ]  Add a scoped CLOUDFLARE_API_TOKEN repository secret; PostgreSQL/MySQL apps also need DATABASE_URL. DATABASE_URL.
-- [ ] Configure the repository secrets in GitHub for the deployment.
 ```powershell
 ◇ Create .github/workflows/void-deploy.yml to deploy on pushes to main?
   Yes
@@ -100,12 +96,22 @@ TODO:
 ╰────────────────────────────────────────────────────────────────────────────────────────────╯
 ```
 
+TODO: 
+- [ ] Add instructions for setting up GitHub Actions to deploy the project to Cloudflare.
+- [ ]  Add a scoped CLOUDFLARE_API_TOKEN repository secret; PostgreSQL/MySQL apps also need DATABASE_URL. DATABASE_URL.
+- [ ] Configure the repository secrets in GitHub for the deployment.
+- [ ]
+- [ ] "Keep cloudflare.account_id in void.config.ts." Might be [this]( https://vscode.dev/github/photon-photo/project-photon/blob/dev/void.config.ts#L10)
+
+
+### DeprecationWarning
 
 ```powershell
 ◒ Installing dependencies with vp (0s)(node:25656) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 ```
 
+## Project Initialization Report
 
 ```powershell
 ✓ Configured Void
@@ -128,6 +134,7 @@ TODO:
 Done in 2m 34.9s using pnpm v12.26.0
 ```
 
+### note: You are running `vp dev` as a Vite+ built-in command. If you meant to run the dev npm script, use `vpr dev` instead.
 
 ```powershell
 PS C:\Users\greeffer\Projects\project-photon> vp dev                
@@ -136,23 +143,4 @@ VITE+ - The Unified Toolchain for the Web
 note: You are running `vp dev` as a Vite+ built-in command. If you meant to run the dev npm script, use `vpr dev` instead.
 Selected package: cloudflare-images (packages/cloudflare-images)
 Tip: run this directly with `vp -C packages/cloudflare-images dev`
-```
-
-
-```powershell
-  VITE+ v1.7.0  ready in 238 ms
-
-  ➜  Local:   http://localhost:5173/
-  ➜  Network: use --host to expose
-  ➜  press h + enter to show help
-h
-
-  Shortcuts
-  press r + enter to restart the server
-  press u + enter to show server url
-  press o + enter to open in browser
-  press c + enter to clear console
-  press q + enter to quit
-q
-PS C:\Users\greeffer\Projects\project-photon> 
 ```
