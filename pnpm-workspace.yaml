@@ -1,7 +1,14 @@
 packages:
   - apps/*
   - packages/*
-  - tools/*
+
+allowBuilds:
+  '@firebase/util': true
+  protobufjs: true
+  better-sqlite3: false
+  esbuild: true
+  sharp: true
+  workerd: true
 
 catalogMode: prefer
 
@@ -13,6 +20,3 @@ catalog:
   vite-plus: 1.7.0
 overrides:
   vite@*: "catalog:"
-allowBuilds:
-  '@firebase/util': true
-  protobufjs: true

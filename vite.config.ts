@@ -1,6 +1,9 @@
 import { defineConfig } from "vite-plus";
+import { voidPlugin } from "void";
+
 
 export default defineConfig({
+  plugins: [voidPlugin()],
   fmt: {},
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "agents/apps/photon-camera.md",
+                "file": "agents/apps/photon-web-gallery.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "photon-camera"
+              "title": "photon-web-gallery"
             }
           }
         ]
@@ -185,25 +185,34 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "copilot:Open Copilot Chat": false
     }
   },
-  "active": "9f7e1dd331b7350d",
+  "active": "6faca3a45cf88562",
   "lastOpenFiles": [
+    "_tmp_2396_3b091c40",
+    "void.config.ts",
+    "packages/cloudflare-images/void.config.ts",
+    "_tmp_26436_36cd0c54",
+    "_tmp_31008_18577c28",
+    "pnpm-lock.yaml",
+    "_tmp_30208_044f613c",
+    "_tmp_8696_040ae980",
+    "_tmp_6852_1d93d894",
+    "_tmp_27536_3810c498",
+    "_tmp_17052_3293a350",
+    "agents/apps/photon-camera.md",
     "agents/TODO.md",
     "stitch/TODO.md",
     "stitch/README.md",
     "docs/README.md",
-    "stitch/New Text Document.txt",
     "agents/Development-Setup.md",
     "agents/Deployment.md",
     "README.md",
-    "github",
     "stitch/repository-open-graph-template/repository-open-graph-template.png",
     "docs/TODO.md",
-    "stitch",
     "agents/tools.md",
-    "agents",
     "agents/packages/x-auth/README.md",
     "docs/docs.md",
     "TODO.md",
@@ -214,19 +223,11 @@
     "agents/packages/meta-auth/README.md",
     "agents/packages/github-auth/README.md",
     "docs/Project Root/packages/github-auth/Untitled.md",
-    "agents/docs",
     "agents/packages/cloudflare-images/README.md",
-    "agents/packages/github-auth",
-    "agents/packages/meta-auth",
-    "agents/packages/x-auth",
-    "agents/packages/cloudflare-images",
     "docs/Project Root/packages/l.md",
     "agents/packages/google-auth/README.md",
-    "agents/packages/google-auth",
     "packages/google-auth/README.md",
-    "agents/apps/photon-camera.md",
     "docs/images/Sample Images/README.md",
-    "apps/photon-camera/AGENTS.md",
     "apps/photon-web-gallery/src/assets/vite.svg",
     "apps/photon-web-gallery/src/assets/typescript.svg",
     "apps/photon-web-gallery/src/assets/hero.png",
